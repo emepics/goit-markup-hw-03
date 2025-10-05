@@ -31,7 +31,6 @@ a {
 }
 
 button {
-  display: block;
   background: none;
   border: none;
   padding: 0;
@@ -145,6 +144,7 @@ img {
 }
 
 .hero-button {
+  display: block;
   min-width: 169px;
   display: flex;
   font-weight: 500;
@@ -258,7 +258,7 @@ img {
 }
 
 .member-info {
-  margin: 32px 0px;
+  padding: 32px 0px;
 }
 /* #endregion */
 /* #region portfolio */
