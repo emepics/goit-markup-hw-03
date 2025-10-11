@@ -25,7 +25,7 @@ a {
   text-decoration: none;
 }
 .container {
-  max-width: 1158;
+  max-width: 1158px;
   padding: 0 15px;
   margin: 0 auto;
 }
@@ -49,7 +49,6 @@ img {
   border-bottom: 1px solid #e7e9fc;
 }
 .header-container {
-  width: 1158px;
   display: flex;
   align-items: center;
 }
@@ -196,8 +195,6 @@ img {
   color: #434455;
 }
 .adv-list {
-  margin: 0 auto;
-  width: 1128px;
   display: flex;
   align-items: center;
   gap: 24px;
@@ -214,8 +211,6 @@ img {
   padding: 120px 0;
 }
 .team-card {
-  margin: 0 auto;
-  width: 1128px;
   display: flex;
   align-items: center;
   gap: 24px;
@@ -276,12 +271,10 @@ img {
 }
 
 .portfolio-list {
-  width: 1128px;
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 48px 24px;
-  margin: 0 auto;
 }
 
 .portfolio-item {
@@ -321,7 +314,6 @@ img {
   margin-bottom: 16px;
 }
 .container-footer {
-  width: 1128px;
 }
 
 .footer-studio {
@@ -334,7 +326,7 @@ img {
   color: #f4f4fd;
 }
 .footer-descr {
-  width: 264px;
+  max-width: 264px;
 
   font-weight: 400;
   font-size: 16px;
